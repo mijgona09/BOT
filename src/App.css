@@ -1,0 +1,19 @@
+*{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  line-height: 32px;
+}
+div p{
+  color: grey;
+}
+.all{
+  background: linear-gradient(90deg, #5B52A3 0%, #40B8EA 100%);
+}
+.p{
+  color: white;
+}
+.h1{
+  line-height: 60px;
+}
+.h{
+  line-height: 45px;
+}
